@@ -4,5 +4,7 @@ Feel free to edit it (after a quick register at github) !
 
 here is an **IRC channel**  (internet relay text chat) for NRR:  
 
+In there, type **/help** for instructions.
+
 
 http://chat.mibbit.com/?channel=%23netrunner-rolling&server=irc.as.rizon.net
