@@ -1,0 +1,1 @@
+back to [NRR forum](http://forums.netrunner.com/forumdisplay.php?fid=88)
