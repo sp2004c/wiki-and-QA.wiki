@@ -24,19 +24,28 @@ what's not gonna help - seemingly SUPPRESSING compression is impossible:
 
 `grub2 : "sparse file is not allowed" `
 
-ls -lash   ##  if a file has 2 diff. sizes                 ---> sparse
+`ls -lash   ##  if a file has 2 diff. sizes                 ---> sparse`
+
 `# 4,0K -rw-r--r-- 1 root root 1,0K  7. Okt 19:17 grubenv     #    sparse   :-(   `
 
 `sudo  grub-editenv grubenv2  create    # make a possibly sparse file`
+
 `mv grubenv grubS.env`
 
 `cp  --sparse=never grubenv2 grubenv  # un-sparse the file`
+
 `btrfs property    set /boot/grub/grubenv compression ""`
+
 `btrfs property    get /boot/grub/grubenv compression    `
+
 `#btrfs property    set <file>             compression <zlib|lzo>  `
  
 `#compress never -- if the NOCOMPRESS flag is set per-file/-directory :`
+
 `chattr -c  -V  /boot/grub/grubenv      # -R recursevly`
+
 `lsattr         /boot/grub/grubenv      `
+
 `#chattr 1.43.6 (29-Aug-2017)`
+
 `#Flags of /boot/grub/grubenv set as ------------------- `
