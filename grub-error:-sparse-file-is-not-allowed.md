@@ -21,17 +21,24 @@ ls -lash   ##  if a file has 2 diff. sizes                 ---> sparse
 
 
 sudo  grub-editenv grubenv2  create    # make a possibly sparse file
+
 mv grub.env grubS.env
+
 cp  --sparse=never grubS.env grub.env  # un-sparse the file
 
 btrfs property    set /boot/grub/grubenv compression ""
+
 btrfs property    get /boot/grub/grubenv compression    
+
 #btrfs property    set <file>             compression <zlib|lzo>  
  
  
 #compress never -- if the NOCOMPRESS flag is set per-file/-directory :
+
 chattr -c  -V  /boot/grub/grubenv      # -R recursevly
+
 lsattr         /boot/grub/grubenv      
 
 chattr 1.43.6 (29-Aug-2017)
+
 Flags of /boot/grub/grubenv set as ------------------- 
