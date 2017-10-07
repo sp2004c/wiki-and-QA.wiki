@@ -3,8 +3,7 @@ On a NRR btrfs install, one runs into:
 **grub error: sparse file is not allowed - press any key to continue**
 
 good news: even without keypress, booting will resume
-bad news: this cannot be fixed easily
-
+bad news: this cannot be fixed easily - the "save last entry as default" is not working on btrfs hence.
 ***
 
 links:
