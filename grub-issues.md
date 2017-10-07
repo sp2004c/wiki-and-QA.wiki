@@ -8,5 +8,8 @@ NRR (like Manjaro and Arch with intel-ucode installed) must be used to manage gr
 Most other distributions (like Debian, Ubuntu, etc.) do not know how to handle the way grub loads the intel-ucode under Arch/Manjaro. 
 
 
+***
+
 https://wiki.archlinux.org/index.php/microcode#GRUB
+
 https://wiki.archlinux.org/index.php/GRUB/Tips_and_tricks#GUI_configuration_tools 
