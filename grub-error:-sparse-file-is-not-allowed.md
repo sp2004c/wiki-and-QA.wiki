@@ -1,6 +1,6 @@
 On a NRR btrfs install, one runs into:
 
-grub error: sparse file is not allowed - press any key to continue
+**grub error: sparse file is not allowed - press any key to continue**
 
 good news: even without keypress, booting will resume
 bad news: this cannot be fixed easily
