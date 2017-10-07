@@ -16,6 +16,7 @@ what's not gonna help - seemingly SUPPRESSING compression is impossible:
 `grub2 : "sparse file is not allowed" `
 
 ls -lash   ##  if a file has 2 diff. sizes                 ---> sparse
+
 `4,0K -rw-r--r-- 1 root root 1,0K  7. Okt 19:17 grubenv     #    sparse   :-(   `
 
 
