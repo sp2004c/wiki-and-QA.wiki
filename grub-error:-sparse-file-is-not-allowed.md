@@ -31,9 +31,9 @@ ls -lash   ##  if a file has 2 diff. sizes                 ---> sparse
 
 `sudo  grub-editenv grubenv2  create    # make a possibly sparse file`
 
-`mv grub.env grubS.env`
+`mv grubenv grubS.env`
 
-`cp  --sparse=never grubS.env grub.env  # un-sparse the file`
+`cp  --sparse=never grubenv2 grubenv  # un-sparse the file`
 
 `btrfs property    set /boot/grub/grubenv compression ""`
 
