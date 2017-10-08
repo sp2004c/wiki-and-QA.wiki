@@ -10,4 +10,4 @@ an **IRC channel**  (internet relay text chat) for NRR. In there, type **/help**
 
 http://chat.mibbit.com/?channel=%23netrunner-rolling&server=irc.as.rizon.net
 
-subreddit:  https://www.reddit.com/r/netrunner_os/
+subreddit:  https://www.reddit.com/r/netrunner_os/  announcement:  https://redd.it/753w1z
