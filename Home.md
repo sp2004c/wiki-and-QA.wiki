@@ -9,3 +9,5 @@ NRR flashable ISO image via bitTorrent click: [NRR Image](http://linuxtracker.or
 an **IRC channel**  (internet relay text chat) for NRR. In there, type **/help** for instructions.
 
 http://chat.mibbit.com/?channel=%23netrunner-rolling&server=irc.as.rizon.net
+
+subreddit:  https://www.reddit.com/r/netrunner_os/
