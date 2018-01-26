@@ -13,3 +13,16 @@ Most other distributions (like Debian, Ubuntu, etc.) do not know how to handle t
 https://wiki.archlinux.org/index.php/microcode#GRUB
 
 https://wiki.archlinux.org/index.php/GRUB/Tips_and_tricks#GUI_configuration_tools 
+
+***
+in case of GRUB boot error / non-bootable disk:
+
+grub-install --root-directory=/mountedHere /dev/sdX
+with devX is usually /dev/sda  if one disk only 
+
+using either:
+grub-customizer
+or
+sudo pacman --root /mountedHere -S linux
+
+often is tricky or fails.
