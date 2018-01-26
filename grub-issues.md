@@ -21,8 +21,8 @@ grub-install --root-directory=/mountedHere /dev/sdX
 with devX is usually /dev/sda  if one disk only 
 
 using either:
-grub-customizer
+**grub-customizer**
 or
-sudo pacman --root /mountedHere -S linux
+sudo **pacman** --root /mountedHere **-S linux**
 
 often is tricky or fails.
