@@ -22,7 +22,9 @@ with devX is usually /dev/sda  if one disk only
 
 using either:
 **grub-customizer**
+
 or
+
 sudo **pacman** --root /mountedHere **-S linux**
 
 often is tricky or fails.
